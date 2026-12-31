@@ -23,9 +23,11 @@ An AGSL playground: a card with a flowing shader surface that tilts as you drag 
 
 The shader needs Android 13 (API 33). Older versions get a fallback layer without it.
 
-## Use it
+## Run it
 
-The Gradle wrapper and version catalog aren't in this repository, so it doesn't build as cloned. Copy the files in [`mesh`](app/src/main/java/com/ardakazanci/mesh) into a Compose project instead.
+Clone the repository, open it in Android Studio and run the `app` configuration on a device or emulator with Android 7.0 (API 24) or later. To build from the terminal, use `./gradlew assembleDebug`.
+
+To use the code in your own project, copy the files in [`mesh`](app/src/main/java/com/ardakazanci/mesh).
 
 ## License
 
